@@ -1,0 +1,8 @@
+### Login
+POST http://localhost:8000/login
+
+### Check cookie
+GET http://localhost:8000/check_cookie
+
+#### Logout
+#POST http://localhost:8000/logout
