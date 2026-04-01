@@ -1,0 +1,12 @@
+<html lang="en">
+<head>
+    <title>Item Details</title>
+    <link href="{{ url_for('static', path='/styles.css') }}" rel="stylesheet">
+</head>
+<body>
+    <!-- will generate a link to the same URL that would be handled
+    by the path operation function read_item(id=id) -->
+    <h1><a href="{{ url_for('read_item', id=id) }}">Item ID: {{ id }}</a></h1>
+</body>
+</html>
+
