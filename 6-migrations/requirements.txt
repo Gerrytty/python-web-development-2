@@ -1,0 +1,10 @@
+fastapi~=0.135.2
+uvicorn
+pydantic~=2.12.5
+sqlmodel~=0.0.37
+asyncpg
+psycopg2-binary
+alembic~=1.18.4
+greenlet
+
+SQLAlchemy~=2.0.48
